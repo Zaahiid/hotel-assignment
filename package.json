@@ -1,0 +1,26 @@
+{
+  "name": "hotel-assignment",
+  "version": "1.0.0",
+  "description": "Runs a small hotel by itself through the hotel system's API",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "resume": "node --env-file-if-exists=.env src/index.js --resume",
+    "recon": "node --env-file-if-exists=.env scripts/recon.js",
+    "ctl": "node --env-file-if-exists=.env scripts/ctl.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=22.9"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zaahiid/hotel-assignment.git"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^3.11.1"
+  }
+}
